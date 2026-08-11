@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/30951974/README.md)
 <div align="center">
 
 # ❄ AMIRPARSA MARJANI ❄
@@ -90,9 +91,6 @@ STATUS ..... Open to roles starting September / October 2026
 > ### ⚡ inflation-forecasting
 > Forecasting inflation from macro and financial time series, comparing model families from OLS through Random Forest.
 > `Python` `Scikit-learn` `Statsmodels` `Econometrics`
-
-> ### ⚔ In the forge
-> A Selenium scraper built when a data provider's API access never materialised, and the data was public anyway.
 
 ---
 
